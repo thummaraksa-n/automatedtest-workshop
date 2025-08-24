@@ -1,0 +1,106 @@
+{"level":30,"time":"2025-08-24T08:32:06.855Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"Listening on 127.0.0.1:60139"}
+(node:93224) DeprecationWarning: Calling start() is no longer necessary. It can be safely omitted.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+{"level":30,"time":"2025-08-24T08:32:07.960Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"Start of node method newBrowser"}
+{"level":30,"time":"2025-08-24T08:32:08.527Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"Adding browser to stack: chromium, version: 139.0.7258.5"}
+{"level":30,"time":"2025-08-24T08:32:08.528Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"End of node method newBrowser"}
+{"level":30,"time":"2025-08-24T08:32:08.528Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"Adding 0 contexts to browser"}
+{"level":30,"time":"2025-08-24T08:32:08.535Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"Start of node method newContext"}
+{"level":30,"time":"2025-08-24T08:32:08.536Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"Creating new context with options: {\"acceptDownloads\":true,\"bypassCSP\":false,\"forcedColors\":\"none\",\"ignoreHTTPSErrors\":true,\"javaScriptEnabled\":true,\"offline\":false,\"reducedMotion\":\"no-preference\",\"serviceWorkers\":\"allow\",\"viewport\":{\"height\":768,\"width\":1200}}"}
+{"level":30,"time":"2025-08-24T08:32:08.536Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@fc4368ca231ff80a120090472c8b3d9c\"},\"headless\":false,\"_contextStack\":[],\"id\":\"browser=baf8ed8c-d2af-4d67-a34e-adba65418c7f\"}"}
+{"level":30,"time":"2025-08-24T08:32:08.536Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"Trace file: "}
+{"level":30,"time":"2025-08-24T08:32:08.548Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"Setting default timeout for context context=b8331443-63f7-4e48-b814-13a290faced4 to 10000"}
+{"level":30,"time":"2025-08-24T08:32:08.549Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"End of node method newContext"}
+{"level":30,"time":"2025-08-24T08:32:08.549Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"Changed active context: context=b8331443-63f7-4e48-b814-13a290faced4"}
+{"level":30,"time":"2025-08-24T08:32:08.552Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"Start of node method newPage"}
+{"level":30,"time":"2025-08-24T08:32:08.552Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@fc4368ca231ff80a120090472c8b3d9c\"},\"headless\":false,\"_contextStack\":[{\"id\":\"context=b8331443-63f7-4e48-b814-13a290faced4\",\"c\":{\"_type\":\"BrowserContext\",\"_guid\":\"browser-context@4f350e078814c098e3401fd889a6bb58\"},\"pageStack\":[],\"options\":{\"acceptDownloads\":true,\"bypassCSP\":false,\"forcedColors\":\"none\",\"ignoreHTTPSErrors\":true,\"javaScriptEnabled\":true,\"offline\":false,\"reducedMotion\":\"no-preference\",\"serviceWorkers\":\"allow\",\"viewport\":{\"height\":768,\"width\":1200}},\"traceFile\":\"\"}],\"id\":\"browser=baf8ed8c-d2af-4d67-a34e-adba65418c7f\"}"}
+{"level":30,"time":"2025-08-24T08:32:09.164Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"Video path: undefined"}
+{"level":30,"time":"2025-08-24T08:32:09.164Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"Changed active page"}
+{"level":30,"time":"2025-08-24T08:32:10.116Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"End of node method newPage"}
+{"level":30,"time":"2025-08-24T08:32:10.119Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-08-24T08:32:10.123Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-08-24T08:32:10.127Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"Start of node method fillText"}
+{"level":30,"time":"2025-08-24T08:32:10.127Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"Strict mode is enabled, find Locator with //input[@id='my-text-id'] in page."}
+{"level":30,"time":"2025-08-24T08:32:10.152Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"End of node method fillText"}
+{"level":30,"time":"2025-08-24T08:32:10.156Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"Start of node method fillText"}
+{"level":30,"time":"2025-08-24T08:32:10.156Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"Strict mode is enabled, find Locator with //input[@name='my-password'] in page."}
+{"level":30,"time":"2025-08-24T08:32:10.163Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"End of node method fillText"}
+{"level":30,"time":"2025-08-24T08:32:10.166Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"Start of node method fillText"}
+{"level":30,"time":"2025-08-24T08:32:10.166Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"Strict mode is enabled, find Locator with //textarea[@name='my-textarea'] in page."}
+{"level":30,"time":"2025-08-24T08:32:10.172Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"End of node method fillText"}
+{"level":30,"time":"2025-08-24T08:32:10.176Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"Start of node method getDomProperty"}
+{"level":30,"time":"2025-08-24T08:32:10.176Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"Strict mode is enabled, find Locator with //input[@placeholder=\"Disabled input\"] in page."}
+{"level":30,"time":"2025-08-24T08:32:10.191Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"Retrieved dom property for element //input[@placeholder=\"Disabled input\"] containing true"}
+{"level":30,"time":"2025-08-24T08:32:10.191Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"End of node method getDomProperty"}
+{"level":30,"time":"2025-08-24T08:32:10.195Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"Start of node method getDomProperty"}
+{"level":30,"time":"2025-08-24T08:32:10.195Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"Strict mode is enabled, find Locator with //input[@value=\"Readonly input\"] in page."}
+{"level":30,"time":"2025-08-24T08:32:10.200Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"Retrieved dom property for element //input[@value=\"Readonly input\"] containing true"}
+{"level":30,"time":"2025-08-24T08:32:10.200Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"End of node method getDomProperty"}
+{"level":30,"time":"2025-08-24T08:32:10.203Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"Start of node method selectOption"}
+{"level":30,"time":"2025-08-24T08:32:10.203Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"Strict mode is enabled, find Locator with //select[@name='my-select'] in page."}
+{"level":30,"time":"2025-08-24T08:32:10.213Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"Option entries: 4"}
+{"level":30,"time":"2025-08-24T08:32:10.213Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"End of node method selectOption"}
+{"level":30,"time":"2025-08-24T08:32:10.213Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"Selected entries: 1"}
+{"level":30,"time":"2025-08-24T08:32:10.216Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"Start of node method fillText"}
+{"level":30,"time":"2025-08-24T08:32:10.216Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"Strict mode is enabled, find Locator with //input[@placeholder=\"Type to search...\"] in page."}
+{"level":30,"time":"2025-08-24T08:32:10.221Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"End of node method fillText"}
+{"level":30,"time":"2025-08-24T08:32:10.226Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"Reading multiplepart uploadFileBySelector"}
+{"level":30,"time":"2025-08-24T08:32:10.226Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"Strict mode is enabled, find Locator with //input[@name='my-file'] in page."}
+{"level":30,"time":"2025-08-24T08:32:10.226Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"Uploading file(s) /Users/mindmc/Desktop/ไม่มีชื่อโฟลเดอร์ 3/data.log to //input[@name='my-file']"}
+{"level":30,"time":"2025-08-24T08:32:10.239Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"Start of node method uncheckCheckbox"}
+{"level":30,"time":"2025-08-24T08:32:10.239Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"Strict mode is enabled, find Locator with //label[normalize-space()='Checked checkbox'] in page."}
+{"level":30,"time":"2025-08-24T08:32:10.295Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"End of node method uncheckCheckbox"}
+{"level":30,"time":"2025-08-24T08:32:10.298Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"Start of node method checkCheckbox"}
+{"level":30,"time":"2025-08-24T08:32:10.298Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"Strict mode is enabled, find Locator with //label[normalize-space()='Default checkbox'] in page."}
+{"level":30,"time":"2025-08-24T08:32:10.359Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"End of node method checkCheckbox"}
+{"level":30,"time":"2025-08-24T08:32:10.361Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"Start of node method checkCheckbox"}
+{"level":30,"time":"2025-08-24T08:32:10.361Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"Strict mode is enabled, find Locator with //label[normalize-space()='Default radio'] in page."}
+{"level":30,"time":"2025-08-24T08:32:10.425Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"End of node method checkCheckbox"}
+{"level":30,"time":"2025-08-24T08:32:10.427Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"Start of node method fillText"}
+{"level":30,"time":"2025-08-24T08:32:10.427Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"Strict mode is enabled, find Locator with //input[@name='my-colors'] in page."}
+{"level":30,"time":"2025-08-24T08:32:10.430Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"End of node method fillText"}
+{"level":30,"time":"2025-08-24T08:32:10.432Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"Start of node method getBoundingBox"}
+{"level":30,"time":"2025-08-24T08:32:10.432Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"Strict mode is enabled, find Locator with //input[@type=\"range\"] in page."}
+{"level":30,"time":"2025-08-24T08:32:10.436Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"End of node method getBoundingBox"}
+{"level":30,"time":"2025-08-24T08:32:10.440Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"Start of node method getBoundingBox"}
+{"level":30,"time":"2025-08-24T08:32:10.440Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"Strict mode is enabled, find Locator with //input[@type=\"range\"] in page."}
+{"level":30,"time":"2025-08-24T08:32:10.443Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"End of node method getBoundingBox"}
+{"level":30,"time":"2025-08-24T08:32:10.448Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"Start of node method mouseMove"}
+{"level":30,"time":"2025-08-24T08:32:10.448Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"Invoking mouse action move with params {\"x\":980,\"y\":242,\"options\":{\"steps\":1}}"}
+{"level":30,"time":"2025-08-24T08:32:10.456Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"End of node method mouseMove"}
+{"level":30,"time":"2025-08-24T08:32:10.457Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"Start of node method mouseButton"}
+{"level":30,"time":"2025-08-24T08:32:10.457Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"Invoking mouse action down with params {\"options\":{\"button\":\"left\",\"clickCount\":1}}"}
+{"level":30,"time":"2025-08-24T08:32:10.459Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"End of node method mouseButton"}
+{"level":30,"time":"2025-08-24T08:32:10.460Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"Start of node method mouseMove"}
+{"level":30,"time":"2025-08-24T08:32:10.460Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"Invoking mouse action move with params {\"x\":1336,\"y\":242,\"options\":{\"steps\":20}}"}
+{"level":30,"time":"2025-08-24T08:32:11.124Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"End of node method mouseMove"}
+{"level":30,"time":"2025-08-24T08:32:11.129Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"Start of node method mouseButton"}
+{"level":30,"time":"2025-08-24T08:32:11.130Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"Invoking mouse action up with params {\"options\":{\"button\":\"left\",\"clickCount\":1}}"}
+{"level":30,"time":"2025-08-24T08:32:11.132Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"End of node method mouseButton"}
+{"level":30,"time":"2025-08-24T08:32:11.136Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"Start of node method fillText"}
+{"level":30,"time":"2025-08-24T08:32:11.136Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"Strict mode is enabled, find Locator with //input[@name=\"my-date\"] in page."}
+{"level":30,"time":"2025-08-24T08:32:11.150Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"End of node method fillText"}
+{"level":30,"time":"2025-08-24T08:32:11.154Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"Start of node method click"}
+{"level":30,"time":"2025-08-24T08:32:11.154Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"Strict mode is enabled, find Locator with //input[@id='my-text-id'] in page."}
+{"level":30,"time":"2025-08-24T08:32:11.231Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"End of node method click"}
+{"level":30,"time":"2025-08-24T08:32:11.235Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"Start of node method takeScreenshot"}
+{"level":30,"time":"2025-08-24T08:32:11.235Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","Take screenshot with options: ":{"path":"/Users/mindmc/Desktop/ไม่มีชื่อโฟลเดอร์ 3/Test Cases/browser/screenshot/robotframework-browser-screenshot-1.png","fileType":"png","fullPage":false,"timeout":10000,"omitBackground":false}}
+{"level":30,"time":"2025-08-24T08:32:11.341Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"End of node method takeScreenshot"}
+{"level":30,"time":"2025-08-24T08:32:11.344Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-08-24T08:32:11.345Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-08-24T08:32:11.348Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-08-24T08:32:11.349Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-08-24T08:32:11.350Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-08-24T08:32:11.351Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-08-24T08:32:11.352Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-08-24T08:32:11.353Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-08-24T08:32:11.355Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-08-24T08:32:11.357Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-08-24T08:32:11.358Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"Changed active context: context=b8331443-63f7-4e48-b814-13a290faced4"}
+{"level":30,"time":"2025-08-24T08:32:11.358Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"Changing current active page: page=29b51f13-a584-433d-a411-aa075ca5dbee"}
+{"level":30,"time":"2025-08-24T08:32:11.358Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"Changed active page"}
+{"level":30,"time":"2025-08-24T08:32:11.363Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"Start of node method closeContext"}
+{"level":30,"time":"2025-08-24T08:32:11.382Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"Removed page=c1e4a511-a7a8-4bf8-ab21-02eee35518ac from context=b8331443-63f7-4e48-b814-13a290faced4 page stack"}
+{"level":30,"time":"2025-08-24T08:32:11.395Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"End of node method closeContext"}
+{"level":30,"time":"2025-08-24T08:32:11.424Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"Start of node method closeAllBrowsers"}
+{"level":30,"time":"2025-08-24T08:32:11.558Z","pid":93224,"hostname":"Angeliqz-Mac-Air.local","msg":"End of node method closeAllBrowsers"}

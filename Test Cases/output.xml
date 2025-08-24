@@ -1,0 +1,258 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.13.7 on darwin)" generated="2025-08-24T15:32:06.363047" rpa="false" schemaversion="5">
+<suite id="s1" name="Workshop" source="/Users/mindmc/Desktop/ไม่มีชื่อโฟลเดอร์ 3/Test Cases/workshop.robot">
+<kw name="Open Web Browser" owner="workshop" type="SETUP">
+<kw name="New Browser" owner="Browser">
+<msg time="2025-08-24T15:32:06.479369" level="INFO">{"browser": "chromium", "headless": false, "chromiumSandbox": false, "devtools": false, "handleSIGHUP": true, "handleSIGINT": true, "handleSIGTERM": true, "slowMo": 0.0, "timeout": 30000.0, "tracesDir": "/Users/mindmc/Desktop/\u0e44\u0e21\u0e48\u0e21\u0e35\u0e0a\u0e37\u0e48\u0e2d\u0e42\u0e1f\u0e25\u0e40\u0e14\u0e2d\u0e23\u0e4c 3/Test Cases/browser/traces/temp/56189129-605f-40cd-aa0e-5d56478fcca8"}</msg>
+<msg time="2025-08-24T15:32:06.503733" level="INFO">Starting Browser process /Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/Browser/wrapper/index.js using at 127.0.0.1:60139</msg>
+<msg time="2025-08-24T15:32:08.530057" level="INFO">Successfully created browser with options: {"browser":"chromium","headless":false,"chromiumSandbox":false,"devtools":false,"handleSIGHUP":true,"handleSIGINT":true,"handleSIGTERM":true,"slowMo":0,"timeout":30000,"tracesDir":"/Users/mindmc/Desktop/ไม่มีชื่อโฟลเดอร์ 3/Test Cases/browser/traces/temp/56189129-605f-40cd-aa0e-5d56478fcca8"}</msg>
+<arg>${browser}</arg>
+<arg>headless=False</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Create a new playwright Browser with specified options.</doc>
+<status status="PASS" start="2025-08-24T15:32:06.478832" elapsed="2.051528"/>
+</kw>
+<kw name="New Context" owner="Browser">
+<msg time="2025-08-24T15:32:08.533461" level="INFO">{
+  "acceptDownloads": true,
+  "bypassCSP": false,
+  "forcedColors": "none",
+  "ignoreHTTPSErrors": true,
+  "javaScriptEnabled": true,
+  "offline": false,
+  "reducedMotion": "no-preference",
+  "serviceWorkers": "allow",
+  "viewport": {
+    "height": 768,
+    "width": 1200
+  }
+}</msg>
+<msg time="2025-08-24T15:32:08.550143" level="INFO">Successfully created context. </msg>
+<msg time="2025-08-24T15:32:08.550224" level="INFO">{'acceptDownloads': True, 'bypassCSP': False, 'forcedColors': 'none', 'ignoreHTTPSErrors': True, 'javaScriptEnabled': True, 'offline': False, 'reducedMotion': 'no-preference', 'serviceWorkers': 'allow', 'viewport': {'height': 768, 'width': 1200}}</msg>
+<arg>viewport={"width": 1200, "height": 768}</arg>
+<arg>ignoreHTTPSErrors=True</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Create a new BrowserContext with specified options.</doc>
+<status status="PASS" start="2025-08-24T15:32:08.530885" elapsed="0.019418"/>
+</kw>
+<kw name="New Page" owner="Browser">
+<msg time="2025-08-24T15:32:10.118061" level="INFO">Successfully initialized new page object and opened url: https://www.selenium.dev/selenium/web/web-form.html</msg>
+<arg>url=${url}</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Open a new Page.</doc>
+<status status="PASS" start="2025-08-24T15:32:08.550496" elapsed="1.567730"/>
+</kw>
+<status status="PASS" start="2025-08-24T15:32:06.478271" elapsed="3.640081"/>
+</kw>
+<test id="s1-t1" name="Web Form Test Case" line="10">
+<kw name="Input Text" owner="workshop">
+<kw name="Fill Text" owner="Browser">
+<msg time="2025-08-24T15:32:10.125670" level="INFO">Fills the text 'Hello Robot' in the given field.</msg>
+<arg>${xpath}</arg>
+<arg>${text}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2025-08-24T15:32:10.125249" elapsed="0.028217"/>
+</kw>
+<arg>${text_input}</arg>
+<arg>Hello Robot</arg>
+<status status="PASS" start="2025-08-24T15:32:10.124835" elapsed="0.028751"/>
+</kw>
+<kw name="Input Text" owner="workshop">
+<kw name="Fill Text" owner="Browser">
+<msg time="2025-08-24T15:32:10.154538" level="INFO">Fills the text 'MySrcret123' in the given field.</msg>
+<arg>${xpath}</arg>
+<arg>${text}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2025-08-24T15:32:10.154139" elapsed="0.009956"/>
+</kw>
+<arg>${password}</arg>
+<arg>MySrcret123</arg>
+<status status="PASS" start="2025-08-24T15:32:10.153798" elapsed="0.010416"/>
+</kw>
+<kw name="Input Text" owner="workshop">
+<kw name="Fill Text" owner="Browser">
+<msg time="2025-08-24T15:32:10.165340" level="INFO">Fills the text 'This is a test textarea input' in the given field.</msg>
+<arg>${xpath}</arg>
+<arg>${text}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2025-08-24T15:32:10.164865" elapsed="0.008919"/>
+</kw>
+<arg>${textarea}</arg>
+<arg>This is a test textarea input</arg>
+<status status="PASS" start="2025-08-24T15:32:10.164440" elapsed="0.009454"/>
+</kw>
+<kw name="Get Property" owner="Browser">
+<msg time="2025-08-24T15:32:10.193323" level="INFO">Property: True</msg>
+<msg time="2025-08-24T15:32:10.193605" level="INFO">${state1Input} = True</msg>
+<var>${state1Input}</var>
+<arg>${disabled_input}</arg>
+<arg>disabled</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns the ``property`` of the element found by ``selector``.</doc>
+<status status="PASS" start="2025-08-24T15:32:10.174075" elapsed="0.019573"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-08-24T15:32:10.194149" level="INFO">Disable Input status : True</msg>
+<arg>Disable Input status : ${state1Input}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-08-24T15:32:10.193887" elapsed="0.000299"/>
+</kw>
+<kw name="Get Property" owner="Browser">
+<msg time="2025-08-24T15:32:10.201176" level="INFO">Property: True</msg>
+<msg time="2025-08-24T15:32:10.201309" level="INFO">${state2Input} = True</msg>
+<var>${state2Input}</var>
+<arg>${readonly_input}</arg>
+<arg>readOnly</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns the ``property`` of the element found by ``selector``.</doc>
+<status status="PASS" start="2025-08-24T15:32:10.194303" elapsed="0.007029"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-08-24T15:32:10.201737" level="INFO">Readonly Input status : True</msg>
+<arg>Readonly Input status : ${state2Input}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-08-24T15:32:10.201533" elapsed="0.000242"/>
+</kw>
+<kw name="Select Options By" owner="Browser">
+<msg time="2025-08-24T15:32:10.202296" level="INFO">Selects the option(s) 3 by attribute SelectAttribute.value from element //select[@name='my-select'].</msg>
+<arg>${dropdown_select}</arg>
+<arg>value</arg>
+<arg>3</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Selects options from select element found by ``selector``.</doc>
+<status status="PASS" start="2025-08-24T15:32:10.201898" elapsed="0.012685"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2025-08-24T15:32:10.215241" level="INFO">Fills the text 'Chicago' in the given field.</msg>
+<arg>${dropdown_list}</arg>
+<arg>Chicago</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2025-08-24T15:32:10.214811" elapsed="0.007832"/>
+</kw>
+<kw name="Upload File By Selector" owner="Browser">
+<arg>${upload}</arg>
+<arg>path=/Users/mindmc/Desktop/ไม่มีชื่อโฟลเดอร์ 3/Test Cases/../data.log</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Uploads file from ``path`` to file input element matched by selector.</doc>
+<status status="PASS" start="2025-08-24T15:32:10.223150" elapsed="0.013968"/>
+</kw>
+<kw name="Uncheck Checkbox" owner="Browser">
+<arg>//label[normalize-space()='Checked checkbox']</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Unchecks the checkbox found by ``selector``.</doc>
+<status status="PASS" start="2025-08-24T15:32:10.237347" elapsed="0.058752"/>
+</kw>
+<kw name="Check Checkbox" owner="Browser">
+<arg>//label[normalize-space()='Default checkbox']</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Checks the checkbox or selects radio button found by ``selector``.</doc>
+<status status="PASS" start="2025-08-24T15:32:10.296744" elapsed="0.063272"/>
+</kw>
+<kw name="Check Checkbox" owner="Browser">
+<arg>//label[normalize-space()='Default radio']</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Checks the checkbox or selects radio button found by ``selector``.</doc>
+<status status="PASS" start="2025-08-24T15:32:10.360233" elapsed="0.066010"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2025-08-24T15:32:10.426885" level="INFO">Fills the text '#ff0000' in the given field.</msg>
+<arg>//input[@name='my-colors']</arg>
+<arg>txt=#ff0000</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2025-08-24T15:32:10.426469" elapsed="0.004468"/>
+</kw>
+<kw name="Get BoundingBox" owner="Browser">
+<msg time="2025-08-24T15:32:10.437637" level="INFO">${box} = {'x': 802, 'y': 230, 'width': 356, 'height': 24}</msg>
+<var>${box}</var>
+<arg>//input[@type="range"]</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Gets elements size and location as an object ``{x: float, y: float, width: float, height: float}``.</doc>
+<status status="PASS" start="2025-08-24T15:32:10.431128" elapsed="0.006551"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2025-08-24T15:32:10.438528" level="INFO">${width} = 356</msg>
+<var>${width}</var>
+<arg>${box['width']}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2025-08-24T15:32:10.437899" elapsed="0.000656"/>
+</kw>
+<kw name="Drag And Drop Relative To" owner="Browser">
+<msg time="2025-08-24T15:32:10.447959" level="INFO">Moving mouse to x: 980.0, y: 242.0 coordinates.</msg>
+<msg time="2025-08-24T15:32:10.460366" level="INFO">Moving mouse to x: 1336.0, y: 242.0 coordinates.</msg>
+<msg time="2025-08-24T15:32:11.128633" level="INFO">No coordinates where set. Action appears at current position.</msg>
+<arg>//input[@type="range"]</arg>
+<arg>${width}</arg>
+<arg>0</arg>
+<arg>steps=20</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Executes a Drag&amp;Drop operation from the element selected by ``selector_from``
+to coordinates relative to the center of that element.</doc>
+<status status="PASS" start="2025-08-24T15:32:10.438718" elapsed="0.694503"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2025-08-24T15:32:11.134483" level="INFO">Fills the text '30/07/2025' in the given field.</msg>
+<arg>//input[@name="my-date"]</arg>
+<arg>txt=30/07/2025</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2025-08-24T15:32:11.133678" elapsed="0.017990"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2025-08-24T15:32:11.152648" level="INFO">Clicks the element '//input[@id='my-text-id']'.</msg>
+<arg>//input[@id='my-text-id']</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2025-08-24T15:32:11.152021" elapsed="0.079811"/>
+</kw>
+<kw name="Take Screenshot" owner="Browser">
+<msg time="2025-08-24T15:32:11.342430" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="browser/screenshot/robotframework-browser-screenshot-1.png" target="_blank"&gt;&lt;img src="browser/screenshot/robotframework-browser-screenshot-1.png" width="800px"/&gt;&lt;/a&gt;</msg>
+<tag>PageContent</tag>
+<doc>Takes a screenshot of the current window or element and saves it to disk.</doc>
+<status status="PASS" start="2025-08-24T15:32:11.232140" elapsed="0.110415"/>
+</kw>
+<tag>TC1</tag>
+<status status="PASS" start="2025-08-24T15:32:10.118490" elapsed="1.224242"/>
+</test>
+<status status="PASS" start="2025-08-24T15:32:06.365247" elapsed="4.981239"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="1" fail="0" skip="0">TC1</stat>
+</tag>
+<suite>
+<stat name="Workshop" id="s1" pass="1" fail="0" skip="0">Workshop</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

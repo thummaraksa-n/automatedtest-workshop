@@ -1,0 +1,47 @@
+string_value: "Hello, Robot Framework!"
+int_value: 42
+float_value: 3.14159
+boolean_true: true
+boolean_false: false
+null_value: null
+
+list_value:
+  - Apple
+  - Banana
+  - Cherry
+
+dict_value:
+  name: "Kachain"
+  age: 32
+  skills:
+    - Python
+    - Robot Framework
+    - YAML
+
+dict_value:
+  profile:
+    name: "MJ"
+    age: 18
+  skills:
+    - Python
+    - Robot Framework
+  credentials:
+    username: "admin"
+    password: "123456"
+
+# --- Nested structures ---
+nested_dict:
+  environment:
+    url: "https://example.com"
+    port: 443
+  credentials:
+    username: "admin"
+    password: "123456"
+
+nested_list:
+  - name: "User A"
+    role: "Admin"
+  - name: "User B"
+    role: "Editor"
+  - name: "User C"
+    role: "Viewer"

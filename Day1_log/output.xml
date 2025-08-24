@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.13.7 on darwin)" generated="2025-08-22T13:25:08.606376" rpa="false" schemaversion="5">
+<suite id="s1" name="Day1" source="/Users/mindmc/Desktop/ไม่มีชื่อโฟลเดอร์ 3/day1.robot">
+<test id="s1-t1" name="TC1" line="14">
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-08-22T13:25:08.628519" level="INFO">Firstname = Natth</msg>
+<arg>Firstname = ${firstname}</arg>
+<arg>console=True</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-08-22T13:25:08.628316" elapsed="0.000269"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2025-08-22T13:25:08.628809" level="INFO">${nickname} = Mint</msg>
+<var>${nickname}</var>
+<arg>Mint</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2025-08-22T13:25:08.628710" elapsed="0.000119"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-08-22T13:25:08.629374" level="INFO">Nickname =       xx 
+ Mint</msg>
+<arg>Nickname = ${SPACE*5} xx ${\n} ${nickname}</arg>
+<arg>console=true</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-08-22T13:25:08.628919" elapsed="0.000498"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-08-22T13:25:08.629580" level="INFO">/Users/mindmc/Desktop/ไม่มีชื่อโฟลเดอร์ 3</msg>
+<arg>/Users/mindmc/Desktop/ไม่มีชื่อโฟลเดอร์ 3</arg>
+<arg>console=true</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-08-22T13:25:08.629503" elapsed="0.000113"/>
+</kw>
+<tag>tc1</tag>
+<status status="PASS" start="2025-08-22T13:25:08.627722" elapsed="0.001981"/>
+</test>
+<test id="s1-t2" name="TC4" line="39">
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2025-08-22T13:25:08.630193" level="INFO">${json_user} = {'name': 'Alice', 'age': 30, 'roles': ['admin', 'editor']}</msg>
+<var>${json_user}</var>
+<arg>json.loads('${user}')</arg>
+<arg>json</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2025-08-22T13:25:08.630009" elapsed="0.000203"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-08-22T13:25:08.630587" level="INFO">Alice</msg>
+<arg>${json_user["name"]}</arg>
+<arg>console=yes</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-08-22T13:25:08.630291" elapsed="0.000331"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-08-22T13:25:08.630962" level="INFO">30</msg>
+<arg>${json_user["age"]}</arg>
+<arg>console=yes</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-08-22T13:25:08.630694" elapsed="0.000302"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-08-22T13:25:08.631321" level="INFO">['admin', 'editor']</msg>
+<arg>${json_user["roles"]}</arg>
+<arg>console=yes</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-08-22T13:25:08.631065" elapsed="0.000290"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-08-22T13:25:08.631679" level="INFO">editor</msg>
+<arg>${json_user["roles"][1]}</arg>
+<arg>console=yes</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-08-22T13:25:08.631421" elapsed="0.000290"/>
+</kw>
+<tag>tc1</tag>
+<tag>tc4</tag>
+<status status="PASS" start="2025-08-22T13:25:08.629834" elapsed="0.001953"/>
+</test>
+<status status="PASS" start="2025-08-22T13:25:08.608439" elapsed="0.023594"/>
+</suite>
+<statistics>
+<total>
+<stat pass="2" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="2" fail="0" skip="0">tc1</stat>
+<stat pass="1" fail="0" skip="0">tc4</stat>
+</tag>
+<suite>
+<stat name="Day1" id="s1" pass="2" fail="0" skip="0">Day1</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

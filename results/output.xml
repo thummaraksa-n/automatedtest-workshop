@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.13.7 on darwin)" generated="2025-08-24T09:33:14.373147" rpa="false" schemaversion="5">
+<suite id="s1" name="ไม่มีชื่อโฟลเดอร์ 3" source="/Users/mindmc/Desktop/ไม่มีชื่อโฟลเดอร์ 3">
+<suite id="s1-s1" name="Test Cases" source="/Users/mindmc/Desktop/ไม่มีชื่อโฟลเดอร์ 3/Test Cases">
+<suite id="s1-s1-s1" name="Day3" source="/Users/mindmc/Desktop/ไม่มีชื่อโฟลเดอร์ 3/Test Cases/day3.robot">
+<kw name="Open Web Browser" owner="demo_qa_keyword" type="SETUP">
+<kw name="New Browser" owner="Browser">
+<msg time="2025-08-24T09:33:14.548293" level="FAIL">ValueError: Argument 'browser' got value 'chromiumtext-box' that cannot be converted to SupportedBrowsers: SupportedBrowsers does not have member 'chromiumtext-box'. Available: 'chromium', 'firefox' and 'webkit'</msg>
+<arg>${browser}</arg>
+<arg>headless=False</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Create a new playwright Browser with specified options.</doc>
+<status status="FAIL" start="2025-08-24T09:33:14.547775" elapsed="0.004739">ValueError: Argument 'browser' got value 'chromiumtext-box' that cannot be converted to SupportedBrowsers: SupportedBrowsers does not have member 'chromiumtext-box'. Available: 'chromium', 'firefox' and 'webkit'</status>
+</kw>
+<kw name="New Context" owner="Browser">
+<arg>viewport={"width": 1200, "height": 768}</arg>
+<arg>ignoreHTTPSErrors=True</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Create a new BrowserContext with specified options.</doc>
+<status status="NOT RUN" start="2025-08-24T09:33:14.552750" elapsed="0.000440"/>
+</kw>
+<kw name="New Page" owner="Browser">
+<arg>url=${url}</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Open a new Page.</doc>
+<status status="NOT RUN" start="2025-08-24T09:33:14.553332" elapsed="0.000088"/>
+</kw>
+<status status="FAIL" start="2025-08-24T09:33:14.547116" elapsed="0.006440">ValueError: Argument 'browser' got value 'chromiumtext-box' that cannot be converted to SupportedBrowsers: SupportedBrowsers does not have member 'chromiumtext-box'. Available: 'chromium', 'firefox' and 'webkit'</status>
+</kw>
+<test id="s1-s1-s1-t1" name="TC1 TEXT BOX" line="10">
+<msg time="2025-08-24T09:33:14.684118" level="INFO">Starting Browser process /Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/Browser/wrapper/index.js using at 127.0.0.1:64089</msg>
+<status status="FAIL" start="2025-08-24T09:33:14.553663" elapsed="0.034478">Parent suite setup failed:
+ValueError: Argument 'browser' got value 'chromiumtext-box' that cannot be converted to SupportedBrowsers: SupportedBrowsers does not have member 'chromiumtext-box'. Available: 'chromium', 'firefox' and 'webkit'</status>
+</test>
+<status status="FAIL" start="2025-08-24T09:33:14.412450" elapsed="1.955795">Suite setup failed:
+ValueError: Argument 'browser' got value 'chromiumtext-box' that cannot be converted to SupportedBrowsers: SupportedBrowsers does not have member 'chromiumtext-box'. Available: 'chromium', 'firefox' and 'webkit'</status>
+</suite>
+<status status="FAIL" start="2025-08-24T09:33:14.408926" elapsed="1.970226"/>
+</suite>
+<status status="FAIL" start="2025-08-24T09:33:14.377451" elapsed="2.005408"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="ไม่มีชื่อโฟลเดอร์ 3" id="s1" pass="0" fail="1" skip="0">ไม่มีชื่อโฟลเดอร์ 3</stat>
+<stat name="Test Cases" id="s1-s1" pass="0" fail="1" skip="0">ไม่มีชื่อโฟลเดอร์ 3.Test Cases</stat>
+<stat name="Day3" id="s1-s1-s1" pass="0" fail="1" skip="0">ไม่มีชื่อโฟลเดอร์ 3.Test Cases.Day3</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.13.7 on darwin)" generated="2025-08-23T15:44:01.009631" rpa="false" schemaversion="5">
+<suite id="s1" name="Page Load Effect" source="/Users/mindmc/Desktop/ไม่มีชื่อโฟลเดอร์ 3/page_load_effect.robot">
+<test id="s1-t1" name="TC1" line="56">
+<kw name="Open Web Browser">
+<kw name="Set Browser Timeout" owner="Browser">
+<msg time="2025-08-23T15:44:01.246451" level="INFO">Starting Browser process /Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/Browser/wrapper/index.js using at 127.0.0.1:56208</msg>
+<arg>timeout=20s</arg>
+<tag>Config</tag>
+<tag>Setter</tag>
+<doc>Sets the timeout used by most input and getter keywords.</doc>
+<status status="PASS" start="2025-08-23T15:44:01.158089" elapsed="1.762933"/>
+</kw>
+<kw name="New Browser" owner="Browser">
+<msg time="2025-08-23T15:44:02.923390" level="INFO">{"browser": "chromium", "headless": false, "chromiumSandbox": false, "devtools": false, "handleSIGHUP": true, "handleSIGINT": true, "handleSIGTERM": true, "slowMo": 0.0, "timeout": 30000.0, "tracesDir": "/Users/mindmc/Desktop/\u0e44\u0e21\u0e48\u0e21\u0e35\u0e0a\u0e37\u0e48\u0e2d\u0e42\u0e1f\u0e25\u0e40\u0e14\u0e2d\u0e23\u0e4c 3/browser/traces/temp/db089f9c-2b9f-46c3-8914-0dcd1f9d44d9"}</msg>
+<msg time="2025-08-23T15:44:03.925502" level="INFO">Successfully created browser with options: {"browser":"chromium","headless":false,"chromiumSandbox":false,"devtools":false,"handleSIGHUP":true,"handleSIGINT":true,"handleSIGTERM":true,"slowMo":0,"timeout":30000,"tracesDir":"/Users/mindmc/Desktop/ไม่มีชื่อโฟลเดอร์ 3/browser/traces/temp/db089f9c-2b9f-46c3-8914-0dcd1f9d44d9"}</msg>
+<arg>${browser}</arg>
+<arg>headless=False</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Create a new playwright Browser with specified options.</doc>
+<status status="PASS" start="2025-08-23T15:44:02.921772" elapsed="1.004037"/>
+</kw>
+<kw name="New Context" owner="Browser">
+<msg time="2025-08-23T15:44:03.928594" level="INFO">{
+  "acceptDownloads": true,
+  "bypassCSP": false,
+  "forcedColors": "none",
+  "ignoreHTTPSErrors": true,
+  "javaScriptEnabled": true,
+  "offline": false,
+  "reducedMotion": "no-preference",
+  "serviceWorkers": "allow",
+  "viewport": {
+    "height": 768,
+    "width": 1200
+  }
+}</msg>
+<msg time="2025-08-23T15:44:03.976613" level="INFO">Successfully created context. </msg>
+<msg time="2025-08-23T15:44:03.976692" level="INFO">{'acceptDownloads': True, 'bypassCSP': False, 'forcedColors': 'none', 'ignoreHTTPSErrors': True, 'javaScriptEnabled': True, 'offline': False, 'reducedMotion': 'no-preference', 'serviceWorkers': 'allow', 'viewport': {'height': 768, 'width': 1200}}</msg>
+<arg>viewport={"width": 1200, "height": 768}</arg>
+<arg>ignoreHTTPSErrors=True</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Create a new BrowserContext with specified options.</doc>
+<status status="PASS" start="2025-08-23T15:44:03.926200" elapsed="0.050556"/>
+</kw>
+<kw name="New Page" owner="Browser">
+<msg time="2025-08-23T15:44:07.986333" level="INFO">Successfully initialized new page object and opened url: https://tympanus.net/Development/PageLoadingEffects/index.html</msg>
+<arg>url=${url}</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Open a new Page.</doc>
+<status status="PASS" start="2025-08-23T15:44:03.976924" elapsed="4.009719"/>
+</kw>
+<status status="PASS" start="2025-08-23T15:44:01.157541" elapsed="6.829354"/>
+</kw>
+<kw name="For In Click Effects">
+<kw name="Get Element Count" owner="Browser">
+<msg time="2025-08-23T15:44:08.021727" level="INFO">${countEffect} = 13</msg>
+<var>${countEffect}</var>
+<arg>//a[contains(@href, 'index')]</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns the count of elements found with ``selector``.</doc>
+<status status="PASS" start="2025-08-23T15:44:07.988067" elapsed="0.033701"/>
+</kw>
+<for flavor="IN">
+<iter>
+<kw name="Click" owner="Browser">
+<msg time="2025-08-23T15:44:08.022635" level="INFO">Clicks the element '//a[text()="Wave"]'.</msg>
+<arg>//a[text()="${value}"]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2025-08-23T15:44:08.022250" elapsed="0.493101"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2025-08-23T15:44:08.516313" level="INFO">Clicks the element '//a[text()="Show Page Loader"]'.</msg>
+<arg>//a[text()="Show Page Loader"]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2025-08-23T15:44:08.515591" elapsed="0.052806"/>
+</kw>
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2025-08-23T15:44:10.880243" level="INFO">Waited for Element with selector //a[text()="Go back"] at state visible</msg>
+<arg>selector=//a[text()="Go back"]</arg>
+<arg>state=visible</arg>
+<arg>timeout=15s</arg>
+<arg>message="I can't see element"</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2025-08-23T15:44:08.568612" elapsed="2.311966"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2025-08-23T15:44:10.882315" level="INFO">Clicks the element '//a[text()="Go back"]'.</msg>
+<arg>//a[text()="Go back"]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2025-08-23T15:44:10.880868" elapsed="0.149602"/>
+</kw>
+<var name="${value}">Wave</var>
+<status status="PASS" start="2025-08-23T15:44:08.022112" elapsed="3.008465"/>
+</iter>
+<iter>
+<kw name="Click" owner="Browser">
+<msg time="2025-08-23T15:44:11.031516" level="INFO">Clicks the element '//a[text()="Circle"]'.</msg>
+<arg>//a[text()="${value}"]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2025-08-23T15:44:11.030979" elapsed="3.120155"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2025-08-23T15:44:14.151997" level="INFO">Clicks the element '//a[text()="Show Page Loader"]'.</msg>
+<arg>//a[text()="Show Page Loader"]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2025-08-23T15:44:14.151344" elapsed="0.051156"/>
+</kw>
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2025-08-23T15:44:16.511160" level="INFO">Waited for Element with selector //a[text()="Go back"] at state visible</msg>
+<arg>selector=//a[text()="Go back"]</arg>
+<arg>state=visible</arg>
+<arg>timeout=15s</arg>
+<arg>message="I can't see element"</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2025-08-23T15:44:14.202717" elapsed="2.308609"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2025-08-23T15:44:16.512059" level="INFO">Clicks the element '//a[text()="Go back"]'.</msg>
+<arg>//a[text()="Go back"]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2025-08-23T15:44:16.511529" elapsed="0.046163"/>
+</kw>
+<var name="${value}">Circle</var>
+<status status="PASS" start="2025-08-23T15:44:11.030762" elapsed="5.527080"/>
+</iter>
+<var>${value}</var>
+<value>@{effects}</value>
+<status status="PASS" start="2025-08-23T15:44:08.021871" elapsed="8.536072"/>
+</for>
+<arg>Wave</arg>
+<arg>Circle</arg>
+<status status="PASS" start="2025-08-23T15:44:07.987441" elapsed="8.570655"/>
+</kw>
+<msg time="2025-08-23T15:44:16.574377" level="INFO">Switching context to context=34ee4521-5e53-4aad-a099-137b61a94825 in CURRENT</msg>
+<msg time="2025-08-23T15:44:16.596227" level="INFO">Successfully changed active context: context=34ee4521-5e53-4aad-a099-137b61a94825</msg>
+<msg time="2025-08-23T15:44:16.653422" level="INFO">Successfully closed Context</msg>
+<tag>TC1</tag>
+<status status="PASS" start="2025-08-23T15:44:01.157041" elapsed="15.401351"/>
+</test>
+<status status="PASS" start="2025-08-23T15:44:01.011245" elapsed="15.642861"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="1" fail="0" skip="0">TC1</stat>
+</tag>
+<suite>
+<stat name="Page Load Effect" id="s1" pass="1" fail="0" skip="0">Page Load Effect</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

@@ -1,0 +1,7 @@
+dict_value: 
+  profile:
+    name: "MJ"
+    age: 18 
+  skills:
+  - Python
+  - Robot Framework

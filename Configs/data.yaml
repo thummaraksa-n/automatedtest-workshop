@@ -1,0 +1,8 @@
+value1: "Data1"
+list_value:
+  - value1
+  - value2
+  - value3
+dict_var:
+  key1: valuel 
+  key2: value2
